@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ueno Park",
+        "name_ja": "上野恩賜公園",
+        "type": "Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7741, 35.7140]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yoyogi Park",
+        "name_ja": "代々木公園",
+        "type": "Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.6949, 35.6717]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shinjuku Gyoen National Garden",
+        "name_ja": "新宿御苑",
+        "type": "National Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7101, 35.6852]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Inokashira Park",
+        "name_ja": "井の頭恩賜公園",
+        "type": "Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.5742, 35.7008]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hibiya Park",
+        "name_ja": "日比谷公園",
+        "type": "Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7561, 35.6737]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Imperial Palace East Gardens",
+        "name_ja": "皇居東御苑",
+        "type": "Imperial Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7575, 35.6875]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rikugien Gardens",
+        "name_ja": "六義園",
+        "type": "Traditional Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7467, 35.7331]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hamarikyu Gardens",
+        "name_ja": "浜離宮恩賜庭園",
+        "type": "Traditional Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7633, 35.6601]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kasai Rinkai Park",
+        "name_ja": "葛西臨海公園",
+        "type": "Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.8617, 35.6437]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Komazawa Olympic Park",
+        "name_ja": "駒沢オリンピック公園",
+        "type": "Sports Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.6619, 35.6271]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Showa Kinen Park",
+        "name_ja": "国営昭和記念公園",
+        "type": "National Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.3940, 35.7120]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Meiji Jingu Gaien",
+        "name_ja": "明治神宮外苑",
+        "type": "Sports/Public Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7183, 35.6775]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kiyosumi Gardens",
+        "name_ja": "清澄庭園",
+        "type": "Traditional Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7978, 35.6811]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Koishikawa Korakuen",
+        "name_ja": "小石川後楽園",
+        "type": "Traditional Garden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7490, 35.7050]
+      }
+    }
+  ]
+}
